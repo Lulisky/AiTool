@@ -1,0 +1,10 @@
+click
+openai
+python-dotenv
+faiss-cpu
+numpy
+pyserial
+pdfminer.six
+tqdm
+tree_sitter
+requests
